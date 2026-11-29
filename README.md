@@ -62,4 +62,16 @@ I learn in public — most of my repos start as "how does this actually work?" a
 
 - [Fix: Redirect to signin page](https://github.com/aadeshkulkarni/figuringout/pull/32)
 
+## Security Advisories
+
+Vulnerabilities I reported privately and was credited for as reporter.
+
+### [humanbound-firewall](https://github.com/humanbound/humanbound-firewall)
+
+3 credited advisories
+
+- **[GHSA-vxpw-754f-ggrm](https://github.com/humanbound/humanbound-firewall/security/advisories/GHSA-vxpw-754f-ggrm)** · High — LangChain adapter does not screen message content that is a list of blocks, bypassing the firewall for MCP and multimodal content (patched in 0.3.3)
+- **[GHSA-gj79-4h8c-wpgf](https://github.com/humanbound/humanbound-firewall/security/advisories/GHSA-gj79-4h8c-wpgf)** · Moderate — Tier 3 provider refusals are treated as 'no verdict', so fail-open deployments pass the attacks the provider refused (patched in 0.3.3)
+- **[GHSA-9m82-h4c2-624m](https://github.com/humanbound/humanbound-firewall/security/advisories/GHSA-9m82-h4c2-624m)** · Moderate — Payload that is not encodable text makes the engine fail after the verdict, so a fail-open deployment passes a payload the judge blocked (patched in 0.3.2)
+
 Always open to talking about inference, evals, and agent security — reach out on LinkedIn or X.
