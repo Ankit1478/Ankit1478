@@ -62,10 +62,4 @@ I learn in public — most of my repos start as "how does this actually work?" a
 
 - [Fix: Redirect to signin page](https://github.com/aadeshkulkarni/figuringout/pull/32)
 
-### [Universal-File-converter](https://github.com/0718shivam/Universal-File-converter-)
-
-1 merged PR
-
-- [Add authentication checks and login modal to ImageConverter, OCRConverter, and PDFConverter components](https://github.com/0718shivam/Universal-File-converter-/pull/1)
-
 Always open to talking about inference, evals, and agent security — reach out on LinkedIn or X.
