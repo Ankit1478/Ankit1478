@@ -11,6 +11,7 @@ I learn in public — most of my repos start as "how does this actually work?" a
 - **Inference engineering** — learning the math behind LLM inference step by step, running hands-on experiments, and exploring KV-cache layers like LMCache
 - **LLM evaluation** — LLM-as-a-Judge contracts and production-style eval setups
 - **AI agent security** — contributing to open-source LLM red-teaming and agent-security tooling
+- **LLM monitoring** — observability for LLM apps in production: tracing, latency and cost tracking, and catching quality drift
 
 ## Featured projects
 
