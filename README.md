@@ -29,8 +29,9 @@ I learn in public — most of my repos start as "how does this actually work?" a
 
 ### [vLLM](https://github.com/vllm-project/vllm)
 
-2 merged PRs
+3 merged PRs
 
+- [[Bugfix][KV Offload] Reject canonical_layout for specs that don't support it](https://github.com/vllm-project/vllm/pull/70637)
 - [[Bugfix][Frontend] Rebuild echoed text when the tokenizer truncates the prompt](https://github.com/vllm-project/vllm/pull/70121)
 - [[Bugfix][HiSparse][NIXL] Import shared host KV on every node's host leader](https://github.com/vllm-project/vllm/pull/69901)
 
