@@ -29,8 +29,10 @@ I learn in public — most of my repos start as "how does this actually work?" a
 
 ### [vLLM](https://github.com/vllm-project/vllm)
 
-4 merged PRs
+6 merged PRs
 
+- [[KV Offload] Release an unscheduled plan's pins when nothing is in flight](https://github.com/vllm-project/vllm/pull/72908)
+- [[KV Offload] Direct FS: forget failed loads and require every rank's file](https://github.com/vllm-project/vllm/pull/72259)
 - [[KV Offload] Drop the retained key when a promotion's chunk release is deferred](https://github.com/vllm-project/vllm/pull/71923)
 - [[KV Offload] Reject canonical_layout for specs that don't support it](https://github.com/vllm-project/vllm/pull/70637)
 - [[Frontend] Rebuild echoed text when the tokenizer truncates the prompt](https://github.com/vllm-project/vllm/pull/70121)
