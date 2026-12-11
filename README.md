@@ -27,6 +27,12 @@ I contribute fixes to **vLLM**, **SGLang**, **LMCache** and **NVIDIA Dynamo**, c
 - [[Frontend] Rebuild echoed text when the tokenizer truncates the prompt](https://github.com/vllm-project/vllm/pull/70121)
 - [[HiSparse][NIXL] Import shared host KV on every node's host leader](https://github.com/vllm-project/vllm/pull/69901)
 
+### [NVIDIA Dynamo](https://github.com/ai-dynamo/dynamo)
+
+1 merged PR
+
+- [fix(vllm): record the offload connector on PdConnector cache hits](https://github.com/ai-dynamo/dynamo/pull/20297)
+
 ### [humanbound-firewall](https://github.com/humanbound/humanbound-firewall) · 4 merged
 
 - [fix(llm): the default Gemini model is one Google still serves](https://github.com/humanbound/humanbound-firewall/pull/63)
