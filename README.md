@@ -6,7 +6,7 @@ I contribute fixes to **vLLM**, **SGLang**, **LMCache** and **NVIDIA Dynamo**, c
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ankit1478-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit1478)
 [![X](https://img.shields.io/badge/X-@ankit1478-000000?logo=x&logoColor=white)](https://x.com/ankit1478)
 
-**16 merged PRs** in open-source AI infrastructure · **7 in vLLM** · **3 credited security advisories**
+**17 merged PRs** in open-source AI infrastructure · **7 in vLLM** · **1 in NVIDIA Dynamo** · **3 credited security advisories**
 
 ## Focus areas
 
@@ -27,9 +27,7 @@ I contribute fixes to **vLLM**, **SGLang**, **LMCache** and **NVIDIA Dynamo**, c
 - [[Frontend] Rebuild echoed text when the tokenizer truncates the prompt](https://github.com/vllm-project/vllm/pull/70121)
 - [[HiSparse][NIXL] Import shared host KV on every node's host leader](https://github.com/vllm-project/vllm/pull/69901)
 
-### [NVIDIA Dynamo](https://github.com/ai-dynamo/dynamo)
-
-1 merged PR
+### [NVIDIA Dynamo](https://github.com/ai-dynamo/dynamo) · 1 merged
 
 - [fix(vllm): record the offload connector on PdConnector cache hits](https://github.com/ai-dynamo/dynamo/pull/20297)
 
@@ -64,7 +62,7 @@ Reported privately and credited as reporter on [humanbound-firewall](https://git
 
 ## Currently working on
 
-Open fixes in progress for **vLLM** (KV connector, HiSparse, NIXL), **SGLang** (HiCache pipeline-parallel keys), **LMCache** (GDS transfer checks, IPC defaults) and **NVIDIA Dynamo** (PdConnector request ownership).
+Open fixes in progress for **vLLM** (KV connector, HiSparse, NIXL), **SGLang** (HiCache pipeline-parallel keys) and **LMCache** (GDS transfer checks, IPC defaults).
 
 ## Learning in public
 
