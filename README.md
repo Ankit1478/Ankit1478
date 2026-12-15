@@ -17,8 +17,9 @@ I contribute fixes to **vLLM**, **SGLang**, **LMCache** and **NVIDIA Dynamo**, c
 
 ## Merged PRs
 
-### [vLLM](https://github.com/vllm-project/vllm) · 7 merged
+### [vLLM](https://github.com/vllm-project/vllm) · 8 merged
 
+- [[KV Offload] Count a drain's declines only after a completed transfer](https://github.com/vllm-project/vllm/pull/74283)
 - [[KV Offload] Measure tier store latency to completion, not to the next poll](https://github.com/vllm-project/vllm/pull/73152)
 - [[KV Offload] Release an unscheduled plan's pins when nothing is in flight](https://github.com/vllm-project/vllm/pull/72908)
 - [[KV Offload] Direct FS: forget failed loads and require every rank's file](https://github.com/vllm-project/vllm/pull/72259)
