@@ -17,8 +17,9 @@ I contribute fixes to **vLLM**, **SGLang**, **LMCache** and **NVIDIA Dynamo**, c
 
 ## Merged PRs
 
-### [vLLM](https://github.com/vllm-project/vllm) · 8 merged
+### [vLLM](https://github.com/vllm-project/vllm) · 9 merged
 
+- [[HiSparse] Keep decode top-k rows across ShardQ's token-sharded call](https://github.com/vllm-project/vllm/pull/73601)
 - [[KV Offload] Count a drain's declines only after a completed transfer](https://github.com/vllm-project/vllm/pull/74283)
 - [[KV Offload] Measure tier store latency to completion, not to the next poll](https://github.com/vllm-project/vllm/pull/73152)
 - [[KV Offload] Release an unscheduled plan's pins when nothing is in flight](https://github.com/vllm-project/vllm/pull/72908)
