@@ -6,7 +6,7 @@ I contribute fixes to **vLLM**, **SGLang**, **LMCache** and **NVIDIA Dynamo**, c
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ankit1478-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit1478)
 [![X](https://img.shields.io/badge/X-@ankit1478-000000?logo=x&logoColor=white)](https://x.com/ankit1478)
 
-**17 merged PRs** in open-source AI infrastructure · **7 in vLLM** · **1 in NVIDIA Dynamo** · **3 credited security advisories**
+**20 merged PRs** in open-source AI infrastructure · **10 in vLLM** · **1 in NVIDIA Dynamo** · **3 credited security advisories**
 
 ## Focus areas
 
@@ -50,7 +50,7 @@ I contribute fixes to **vLLM**, **SGLang**, **LMCache** and **NVIDIA Dynamo**, c
 <details>
 <summary>Other merged PRs (2)</summary>
 
-- [Adrian](https://github.com/secureagentics/Adrian): [Sync alerts.json with the judge prompt taxonomy](https://github.com/secureagentics/Adrian/pull/97)
+- [Adrian-OSS](https://github.com/secureagentics/Adrian-OSS): [Sync alerts.json with the judge prompt taxonomy](https://github.com/secureagentics/Adrian-OSS/pull/97)
 - [figuringout](https://github.com/aadeshkulkarni/figuringout): [Fix: Redirect to signin page](https://github.com/aadeshkulkarni/figuringout/pull/32)
 
 </details>
@@ -65,12 +65,13 @@ Reported privately and credited as reporter on [humanbound-firewall](https://git
 
 ## Currently working on
 
-Open fixes in progress for **vLLM** (KV connector, HiSparse, NIXL), **SGLang** (HiCache pipeline-parallel keys) and **LMCache** (GDS transfer checks, IPC defaults).
+Open fixes in progress for **vLLM** (6 PRs: KV connector, HiSparse, NIXL), **SGLang** (3 PRs: HiCache pipeline-parallel keys) and **LMCache** (2 PRs: GDS transfer checks, IPC defaults).
 
 ## Learning in public
 
 | Project | What it is |
 |---|---|
+| [kv-cache-from-scratch](https://github.com/Ankit1478/kv-cache-from-scratch) | Simple-English notes on how LLMs store the KV cache and how vLLM manages it, from first principles |
 | [inference-engineering-math](https://github.com/Ankit1478/inference-engineering-math) | The math behind LLM inference, step by step |
 | [inference-lab](https://github.com/Ankit1478/inference-lab) | Hands-on LLM inference experiments |
 | [Kv_cache](https://github.com/Ankit1478/Kv_cache) | Prefill vs decode and paged KV cache, demonstrated on SmolLM2 |
