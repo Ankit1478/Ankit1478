@@ -6,7 +6,7 @@ I contribute fixes to **vLLM**, **SGLang**, **LMCache** and **NVIDIA Dynamo**, c
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ankit1478-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit1478)
 [![X](https://img.shields.io/badge/X-@ankit1478-000000?logo=x&logoColor=white)](https://x.com/ankit1478)
 
-**21 merged PRs** in open-source AI infrastructure · **10 in vLLM** · **1 in NVIDIA Dynamo** · **3 credited security advisories**
+**21 merged PRs** in open-source AI infrastructure · **10 in vLLM** · **1 in NVIDIA Dynamo** · **1 in SemiAnalysis InferenceX** · **3 credited security advisories**
 
 ## Focus areas
 
@@ -34,7 +34,7 @@ I contribute fixes to **vLLM**, **SGLang**, **LMCache** and **NVIDIA Dynamo**, c
 
 - [fix(vllm): record the offload connector on PdConnector cache hits](https://github.com/ai-dynamo/dynamo/pull/20297)
 
-### [InferenceX](https://github.com/SemiAnalysisAI/InferenceX-app) · 1 merged
+### [SemiAnalysis InferenceX](https://github.com/SemiAnalysisAI/InferenceX-app) · 1 merged
 
 - [fix(ingest): show vLLM CPU offload hits as host cache](https://github.com/SemiAnalysisAI/InferenceX-app/pull/2348)
 
