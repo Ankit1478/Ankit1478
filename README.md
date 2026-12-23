@@ -1,7 +1,7 @@
 # Hi, I'm Ankit Raj
 
 **Inference engineer** working on KV-cache correctness in distributed LLM serving.
-I contribute fixes to **vLLM**, **SGLang**, **LMCache** and **NVIDIA Dynamo**, covering KV offload and tiering, prefill/decode disaggregation (NIXL) and pipeline-parallel storage. I also do security research on AI agent firewalls.
+I contribute fixes to **vLLM**, **SGLang**, **LMCache**, **NVIDIA Dynamo** and **SemiAnalysis InferenceX**, covering KV offload and tiering, prefill/decode disaggregation (NIXL) and pipeline-parallel storage. I also do security research on AI agent firewalls.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ankit1478-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit1478)
 [![X](https://img.shields.io/badge/X-@ankit1478-000000?logo=x&logoColor=white)](https://x.com/ankit1478)
